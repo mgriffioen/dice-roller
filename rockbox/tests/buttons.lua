@@ -1,0 +1,2 @@
+-- Stands in for the buttons.lua Rockbox generates per model; the harness has
+-- already put the mini's codes in rb.buttons.

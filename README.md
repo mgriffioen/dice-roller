@@ -1,5 +1,7 @@
 # Dice Roller
 
+> There is also a port for Rockbox on the iPod mini 2G: see [rockbox/README.md](rockbox/README.md).
+
 A D&D/RPG dice roller for the [Playdate](https://play.date/). Set up the throw --
 die type, how many, a `+N` modifier, and advantage or disadvantage on a d20 --
 then turn the crank. The dice scatter across the tray, bouncing off the walls and

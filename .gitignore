@@ -4,3 +4,6 @@ build/
 
 # macOS
 .DS_Store
+
+# Rockbox port: host Lua built for the tests
+rockbox/.hostlua
